@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BT Destek Asistanı</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/statik/stil.css">
+</head>
+<body>
+<header>
+  <h1>BT Destek</h1>
+  <label>Çalışan <select id="kisi"></select></label>
+  <button id="yeni" type="button">Yeni konuşma</button>
+  <button id="sifirla" type="button">Demo verisini sıfırla</button>
+</header>
+<main>
+  <section class="konusma" aria-label="Konuşma">
+    <div id="mesajlar" aria-live="polite"></div>
+    <div id="ornekler"></div>
+    <form id="form">
+      <label class="gizli" for="metin">Sorununuz</label>
+      <input id="metin" maxlength="1000" autocomplete="off" placeholder="Sorununuzu yazın">
+      <button type="submit">Gönder</button>
+    </form>
+  </section>
+  <aside aria-label="Vaka dosyası">
+    <h2>Vaka dosyası</h2>
+    <p id="bos">Asistanın yaptığı testler, baktığı kayıtlar ve kararlar burada görünür.</p>
+    <ol id="iz"></ol>
+  </aside>
+</main>
+<script src="/statik/uygulama.js"></script>
+</body>
+</html>
